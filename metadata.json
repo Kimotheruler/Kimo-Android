@@ -1,0 +1,6 @@
+{
+  "name": "Kimo Android",
+  "description": "Official Kimo Android platform for fast and secure app downloads, featuring an integrated advertising and statistical system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
